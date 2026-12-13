@@ -1,0 +1,39 @@
+{
+  "name": "cold-email-deliverability-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency B2B cold-email spam-trigger checker, auto-fixer, and SPF/DKIM/DMARC DNS deliverability auditor + CLI.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "cold-email-audit": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/kit.test.mjs"
+  },
+  "keywords": [
+    "cold-email",
+    "email-deliverability",
+    "spf",
+    "dkim",
+    "dmarc",
+    "spam-checker",
+    "revops",
+    "b2b-sales"
+  ],
+  "homepage": "https://leadlyze.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzlahabib/cold-email-deliverability-kit.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
